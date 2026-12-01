@@ -1,0 +1,6 @@
+{
+  "name": "HR Assistant – Employee Support",
+  "description": "AI-powered bilingual (EN/DE) HR assistant answering questions on annual leave, working hours, and sick leave using fictional demonstration policies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
